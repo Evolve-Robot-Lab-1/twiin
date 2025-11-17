@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Twiin</string>
+    <string name="keyboard_name">Twiin AI Keyboard</string>
+    <string name="accessibility_service_name">Twiin Context Reader</string>
+    <string name="accessibility_service_description">Allows Twiin to read chat context from messaging apps to provide better AI-powered suggestions. Your data is processed locally and never shared without your permission.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Twiin Settings</string>
+    <string name="enable_keyboard">Enable Keyboard</string>
+    <string name="enable_accessibility">Enable Context Reading</string>
+    <string name="ai_settings">AI Settings</string>
+    <string name="api_key">API Key</string>
+    <string name="personality">Digital Twin Personality</string>
+    <string name="auto_suggest">Auto Suggestions</string>
+    <string name="data_export">Export Data</string>
+    <string name="data_import">Import Data</string>
+
+    <!-- Keyboard -->
+    <string name="suggestion_prefix">Twiin suggests:</string>
+    <string name="loading">Loading...</string>
+    <string name="send">Send</string>
+    <string name="space">Space</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="next">Next</string>
+
+    <!-- Digital Twin -->
+    <string name="learning">Learning your style...</string>
+    <string name="personalizing">Personalizing responses...</string>
+</resources>
